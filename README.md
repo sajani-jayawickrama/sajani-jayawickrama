@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm <a href="https://100rabhcsmc.github.io/Me.io/" target="blank">
-UPADYA JAYAWICKRANA</a></h1>
+UPADYA SAJANI JAYAWICKRANA</a></h1>
 
 💻 Aspiring Full-Stack Developer | 🎓 ICT Undergraduate | 🚀 Tech Enthusiast  
 
